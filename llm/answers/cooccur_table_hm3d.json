@@ -1,0 +1,74 @@
+{
+  "rooms": [
+    "kitchen",
+    "bedroom",
+    "bathroom",
+    "living_room",
+    "dining_room",
+    "hallway",
+    "office",
+    "other"
+  ],
+  "table": {
+    "chair": {
+      "kitchen": 0.0797872340425532,
+      "bedroom": 0.1861702127659574,
+      "bathroom": 0.0053191489361702135,
+      "living_room": 0.4521276595744681,
+      "dining_room": 0.18085106382978725,
+      "hallway": 0.015957446808510637,
+      "office": 0.0797872340425532,
+      "other": 0.0
+    },
+    "bed": {
+      "kitchen": 0.0,
+      "bedroom": 1.0,
+      "bathroom": 0.0,
+      "living_room": 0.0,
+      "dining_room": 0.0,
+      "hallway": 0.0,
+      "office": 0.0,
+      "other": 0.0
+    },
+    "plant": {
+      "kitchen": 0.13235294117647065,
+      "bedroom": 0.2573529411764706,
+      "bathroom": 0.02205882352941177,
+      "living_room": 0.2573529411764706,
+      "dining_room": 0.08823529411764708,
+      "hallway": 0.02205882352941177,
+      "office": 0.11029411764705885,
+      "other": 0.11029411764705885
+    },
+    "toilet": {
+      "kitchen": 0.0,
+      "bedroom": 0.0,
+      "bathroom": 0.9803921568627451,
+      "living_room": 0.0,
+      "dining_room": 0.0,
+      "hallway": 0.00980392156862745,
+      "office": 0.00980392156862745,
+      "other": 0.0
+    },
+    "tv_monitor": {
+      "kitchen": 0.07142857142857142,
+      "bedroom": 0.2857142857142857,
+      "bathroom": 0.005952380952380953,
+      "living_room": 0.5059523809523809,
+      "dining_room": 0.005952380952380953,
+      "hallway": 0.017857142857142856,
+      "office": 0.08928571428571429,
+      "other": 0.017857142857142856
+    },
+    "sofa": {
+      "kitchen": 0.0,
+      "bedroom": 0.02941176470588236,
+      "bathroom": 0.0,
+      "living_room": 0.9313725490196079,
+      "dining_room": 0.009803921568627453,
+      "hallway": 0.009803921568627453,
+      "office": 0.009803921568627453,
+      "other": 0.009803921568627453
+    }
+  }
+}

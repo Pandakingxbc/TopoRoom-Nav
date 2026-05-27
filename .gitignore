@@ -1,0 +1,37 @@
+
+data
+
+outputs
+videos
+
+__pycache__/
+*.egg-info
+
+build
+devel
+lockfiles
+
+.catkin_workspace
+.vscode
+
+yolov7
+traced_model.pt
+GroundingDINO
+habitat-lab
+
+# src/planner/utils/lkh_mtsp_solver/LKH/LKH
+# src/planner/utils/lkh_mtsp_solver/LKH/SRC/OBJ/*.o
+*.atsp
+*.tour
+*.par
+bag
+wandb
+
+# TopoRoom-Nav runtime artefacts
+catkin_make.log
+smoke_test.log
+install.log
+install.done
+e2e.done
+e2e_logs/
+p1_cooccur.log

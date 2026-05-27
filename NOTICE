@@ -1,0 +1,48 @@
+TopoRoom-Nav
+============
+
+This project is a derivative work distributed under the GNU General Public
+License v3.0 (see LICENSE).
+
+It is built directly on top of:
+
+  ApexNav: An Adaptive Exploration Strategy for Zero-Shot Object Navigation
+  with Target-Centric Semantic Fusion
+  Authors: Mingjie Zhang, Yuheng Du, Chengkai Wu, Jinni Zhou, Zhenchao Qi,
+           Jun Ma, Boyu Zhou
+  IEEE RA-L 2025 / IEEE ICRA 2026
+  Source: https://github.com/Robotics-STAR-Lab/ApexNav
+  License: GNU GPL v3.0
+
+The original ApexNav code, weights, and design are reused with credit. All
+unchanged ApexNav modules retain their authorship and license. The LICENSE
+file is the unmodified upstream ApexNav LICENSE.
+
+What this fork adds (Pandakingxbc, 2026, GPL v3.0):
+
+  * tools/p0_room_seg_validation.py — RATE-Nav-style watershed validation on
+    HM3D navmesh top-down maps.
+  * tools/p1_gen_cooccur_table.py + llm/answers/cooccur_table_{hm3d,mp3d}.json
+    — DeepSeek-generated P(target | room_type) tables.
+  * tools/room_seg_lib.py — shared watershed core.
+  * room_seg_node/room_seg_node.py — online ROS node performing watershed
+    room segmentation, multi-class GroundingDINO detection, DeepSeek room
+    classification, RoomPrior(r, t) projection, and a RViz-friendly suite
+    of /room_seg/* topics including /room_seg/room_prior_grid.
+  * habitat_evaluation.py — publishes per-episode target category to
+    /topo_room/target_name for consumption by room_seg_node.
+  * llm/client/deepseek_answer.py — reads DEEPSEEK_API_KEY from environment.
+  * src/planner/exploration_manager/{include,src}/exploration_manager.{h,cpp}
+    — RoomPrior subscriber and value-map multiplier inside
+    getSortedSemanticFrontiers, gated by ROS params
+    toporoom/{use_room_prior, w_room, rp_eps}.
+  * src/planner/exploration_manager/config/TopoRoom-Nav{,_Traj}.rviz
+    — RViz configurations with a new "RoomSeg" display group.
+  * scripts/{e2e_run.sh, install_pipeline.sh} — end-to-end runners.
+
+Third-party libraries reused under their own licenses include but are not
+limited to: Habitat-Sim, Habitat-Lab, FUEL, VLFM, GroundingDINO, MobileSAM,
+LAVIS / BLIP-2, YOLOv7. See their respective repositories for license
+details. DeepSeek-V3 is queried as an external service.
+
+This NOTICE is provided in addition to, and not in lieu of, the LICENSE.
